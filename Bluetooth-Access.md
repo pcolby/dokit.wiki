@@ -8,9 +8,9 @@ _To do..._
 
 On macOS, BLE permissions are governed by the "Transparency, Consent, and Control" database (aka `TCC.db`). This can be manipulated via GUI or CLI.
 
-### GUI
+#### GUI
 
-### CLI
+#### CLI
 
 _To do: add SQL examples and screeenshots here_
 
