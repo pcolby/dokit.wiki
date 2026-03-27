@@ -2,7 +2,7 @@ Sometimes you need to do a little work to grant dokit permission to access Bluet
 
 ## Linux
 
-_To do..._
+Most modern version of Qt, running on most modern Linux distros, do not require anything special (Qt libraries can communicate with BlueZ over DBus, for example). However, sometimes the user needs to be added to a special BLE access group, eg:
 
 ```bash
 sudo usermod --append --groups bluetooth "${USER}"
