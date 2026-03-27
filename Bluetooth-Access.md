@@ -18,6 +18,5 @@ On macOS, BLE permissions are governed by the "Transparency, Consent, and Contro
 
 _To do: add SQL examples and screeenshots here_
 
-
 ## Windows
 _To do..._
