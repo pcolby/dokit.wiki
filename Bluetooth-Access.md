@@ -1,4 +1,4 @@
-Sometimes you need to do a little work to grant dokit permission to access Bluetooth Low Energy (BLE) devices. This page offers some tips / suggestions on how.
+Sometimes you need to do a little work to grant `dokit` permission to access Bluetooth Low Energy (BLE) devices. This page offers some tips / suggestions on how.
 
 ## Linux
 
