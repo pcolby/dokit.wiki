@@ -15,11 +15,13 @@ On macOS, [BLE] permissions are governed by the "Transparency, Consent, and Cont
 > [!TIP]
 > Because `dokit` is a CLI application, it's actually the host application / shell that needs the [BLE] access, not `dokit` itself. So since `dokit` is typically being run by [Terminal], it's actually [Terminal] that needs [BLE] access.
 
-When you first run `dokit` (or any other application that requests [BLE] access) under [Terminal], macOS will prompt the user to decide whether or not to grant [BLE] access. However, the user has previously denied [BLE] access, then the user will need to manually grant access, even via the GUI, or CLI.
+When you first run `dokit` (or any other application that requests [BLE] access) under [Terminal], macOS will prompt the user to decide whether or not to grant [BLE] access. However, the user has previously denied [BLE] access, then the user will need to manually grant access, even via the [GUI](#gui), or [CLI](#cli).
 
 #### GUI
 
-_To do: add screenshots_
+To manually enable (or disable) [Terminal] [BLE] access, click the [System Settings] icon in the Dock, or choose _Apple menu > System Settings_. Scroll down to (or search for) _Privacy and Security_, then scroll down to and click on _Bluetooth_.
+
+Find _Terminal_ in the list, and enable via the button.
 
 #### CLI
 
@@ -46,5 +48,6 @@ sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
 _To do..._
 
 [BLE]: https://en.wikipedia.org/wiki/Bluetooth_Low_Energy "Bluetooth Low Energy"
+[System Settings]: https://support.apple.com/en-au/guide/mac-help/mh15217/mac "System Settings on your Mac"
 [`TCC.db`]: https://www.rainforestqa.com/blog/macos-tcc-db-deep-dive "A deep dive into macOS TCC.db"
 [Terminal]: https://en.wikipedia.org/wiki/Terminal_(macOS) "Terminal (macOS)"
