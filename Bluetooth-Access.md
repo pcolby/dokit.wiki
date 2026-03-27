@@ -21,7 +21,11 @@ When you first run `dokit` (or any other application that requests [BLE] access)
 
 To manually enable (or disable) [Terminal] [BLE] access, click the [System Settings] icon in the Dock, or choose _Apple menu > System Settings_. Scroll down to (or search for) _Privacy and Security_, then scroll down to and click on _Bluetooth_.
 
+<img width="827" height="582" alt="System Settings|Privacy and Security" src="https://github.com/user-attachments/assets/adfdddc7-36e8-4aca-9954-432fce66b5da" />
+
 Find _Terminal_ in the list, and enable via the button.
+
+<img width="827" height="582" alt="Privacy and Security|Bluetooth" src="https://github.com/user-attachments/assets/0a4a3ac2-163c-438d-9c3b-c620623ed521" />
 
 #### CLI
 
