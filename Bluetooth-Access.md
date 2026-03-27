@@ -15,6 +15,8 @@ On macOS, [BLE] permissions are governed by the "Transparency, Consent, and Cont
 > [!TIP]
 > Because `dokit` is a CLI application, it's actually the host application / shell that needs the [BLE] access, not `dokit` itself. So since `dokit` is typically being run by [Terminal], it's actually [Terminal] that needs [BLE] access.
 
+When you first run `dokit` (or any other application that requests [BLE] access) under [Terminal], macOS will prompt the user to decide whether or not to grant [BLE] access. However, the user has previously denied [BLE] access, then the user will need to manually grant access, even via the GUI, or CLI.
+
 #### GUI
 
 _To do: add screenshots_
