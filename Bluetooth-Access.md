@@ -21,7 +21,22 @@ _To do: add screenshots_
 
 #### CLI
 
-_To do: add `sqlite` examples_
+You can check the current BLE permission for [Terminal] via:
+
+```bash
+sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
+  "SELECT auth_value FROM access WHERE client = 'com.apple.Terminal' AND service = 'kTCCServiceBluetoothAlways'"
+```
+
+If it return no rows, or `2`, then BLE access is granted. If it's `0`, then permission has been denied.
+
+To grant BLE permissions (regardless of the current status), run:
+
+```bash
+sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
+  "INSERT or REPLACE INTO access ( service, client, client_type, auth_value, auth_reason, auth_version, flags )
+  VALUES ( 'kTCCServiceBluetoothAlways', 'com.apple.Terminal', 0, 2, 3, 1, 0 )"
+```
 
 ## Windows
 _To do..._
