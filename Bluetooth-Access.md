@@ -1,4 +1,4 @@
-Sometimes you need to do a little work to grant `dokit` permission to access Bluetooth Low Energy (BLE) devices. This page offers some tips / suggestions on how.
+Sometimes you need to do a little work to grant `dokit` permission to access Bluetooth Low Energy ([BLE]) devices. This page offers some tips / suggestions on how.
 
 ## Linux
 
@@ -10,10 +10,10 @@ sudo usermod --append --groups bluetooth "${USER}"
 
 ## macOS
 
-On macOS, BLE permissions are governed by the "Transparency, Consent, and Control" database (aka `TCC.db`). This can be manipulated via GUI or CLI.
+On macOS, [BLE] permissions are governed by the "Transparency, Consent, and Control" database (aka [`TCC.db`]). This can be manipulated via GUI or CLI.
 
 > [!TIP]
-> Because `dokit` is a CLI application, it's actually the host application / shell that needs the BLE access, not `dokit` itself. So since `dokit` is typically being run by [Terminal], it's actually [Terminal] that needs BLE access.
+> Because `dokit` is a CLI application, it's actually the host application / shell that needs the [BLE] access, not `dokit` itself. So since `dokit` is typically being run by [Terminal], it's actually [Terminal] that needs [BLE] access.
 
 #### GUI
 
@@ -21,7 +21,7 @@ _To do: add screenshots_
 
 #### CLI
 
-You can check the current BLE permission for [Terminal] via:
+You can check the current [BLE] permission for [Terminal] via:
 
 ```bash
 sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
@@ -29,9 +29,9 @@ sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
    WHERE client = 'com.apple.Terminal' AND service = 'kTCCServiceBluetoothAlways'"
 ```
 
-If it return no rows, or `2`, then BLE access is granted. If it's `0`, then permission has been denied.
+If it return no rows, or `2`, then [BLE] access is granted. If it's `0`, then permission has been denied.
 
-To grant BLE permissions (regardless of the current status), run:
+To grant [BLE] permissions (regardless of the current status), run:
 
 ```bash
 sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
@@ -43,4 +43,6 @@ sqlite3 "${HOME}/Library/Application Support/com.apple.TCC/TCC.db" \
 ## Windows
 _To do..._
 
+[BLE]: https://en.wikipedia.org/wiki/Bluetooth_Low_Energy "Bluetooth Low Energy"
+[`TCC.db`]: https://www.rainforestqa.com/blog/macos-tcc-db-deep-dive "A deep dive into macOS TCC.db"
 [Terminal]: https://en.wikipedia.org/wiki/Terminal_(macOS) "Terminal (macOS)"
