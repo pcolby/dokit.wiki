@@ -12,6 +12,9 @@ sudo usermod --append --groups bluetooth "${USER}"
 
 On macOS, BLE permissions are governed by the "Transparency, Consent, and Control" database (aka `TCC.db`). This can be manipulated via GUI or CLI.
 
+> [!TIP]
+> Because `dokit` is a CLI application, it's actually the host application / shell that needs the BLE access, not `dokit` itself. So since `dokit` is typically being run by [Terminal], it's actually [Terminal] that needs BLE access.
+
 #### GUI
 
 _To do: add screenshots_
@@ -22,3 +25,5 @@ _To do: add `sqlite` examples_
 
 ## Windows
 _To do..._
+
+[Terminal]: https://en.wikipedia.org/wiki/Terminal_(macOS) "Terminal (macOS)"
