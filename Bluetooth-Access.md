@@ -14,9 +14,11 @@ On macOS, BLE permissions are governed by the "Transparency, Consent, and Contro
 
 #### GUI
 
+_To do: add screenshots_
+
 #### CLI
 
-_To do: add SQL examples and screeenshots here_
+_To do: add `sqlite` examples_
 
 ## Windows
 _To do..._
