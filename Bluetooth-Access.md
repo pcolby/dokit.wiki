@@ -2,7 +2,7 @@ Sometimes you need to do a little work to grant `dokit` permission to access Blu
 
 ## Linux
 
-Most modern versions of Qt, running on most modern Linux distros, do not require anything special (Qt libraries can communicate with [BlueZ] over [D-Bus], for example). However, sometimes the user needs to be added to a special [BLE] access group, eg:
+Most modern versions of [Qt], running on most modern Linux distros, do not require anything special ([Qt] can communicate with [BlueZ] over [D-Bus], for example). However, sometimes the user needs to be added to a special [BLE] access group, eg:
 
 ```bash
 sudo usermod --append --groups bluetooth "${USER}"
@@ -54,6 +54,7 @@ _To do..._
 [BLE]: https://en.wikipedia.org/wiki/Bluetooth_Low_Energy "Bluetooth Low Energy"
 [BlueZ]: https://www.bluez.org/ "BlueZ - Official Linux Bluetooth protocol stack"
 [D-Bus]: https://www.freedesktop.org/wiki/Software/dbus/ "D-Bus"
+[Qt]: https://www.qt.io/development/qt-framework "Qt Framework"
 [System Settings]: https://support.apple.com/en-au/guide/mac-help/mh15217/mac "System Settings on your Mac"
 [`TCC.db`]: https://www.rainforestqa.com/blog/macos-tcc-db-deep-dive "A deep dive into macOS TCC.db"
 [Terminal]: https://en.wikipedia.org/wiki/Terminal_(macOS) "Terminal (macOS)"
